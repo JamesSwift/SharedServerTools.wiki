@@ -8,7 +8,7 @@ The project is currently in the middle of development. Every commit leaves the p
 * ~~create user account with sudo access~~
 * ~~change root password?~~
 * ~~disable root ssh login~~
-* reset root authorised_keys (to remove any left by VPS setup)
+* ~reset root authorised_keys (to remove any left by VPS setup)~
 * Find out IP and gateway (V4 & V6) and write to /etc/network/interfaces
 * ~~setup hostname and host file~~
 * ~~install software~~
